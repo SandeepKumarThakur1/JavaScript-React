@@ -1,0 +1,86 @@
+🚀 PART 2: REACT (Core to Advanced)
+
+✅ STEP 1: React Fundamentals (2 Days)
+
+What is React?
+JSX
+Components
+Props
+State
+Event handling
+Conditional rendering
+Lists & keys
+
+🔹 Practical
+Build:
+Counter App
+Todo App
+Toggle component
+
+
+✅ STEP 2: React Hooks (Very Important)
+useState
+useEffect
+useRef
+useMemo
+useCallback
+Custom hooks
+
+🔹 Practical
+API fetch with loading & error
+Stopwatch using useRef
+Prevent unnecessary re-renders
+
+
+✅ STEP 3: Routing + API Integration
+React Router
+Dynamic routes
+useParams
+useNavigate
+
+🔹 Practical Project
+Build:
+Product listing page
+Product detail page
+Fetch from API
+Add to cart
+
+
+✅ STEP 4: State Management
+Context API
+Redux Toolkit (basic understanding)
+
+Build:
+Cart using global state
+
+
+✅ STEP 5: Performance Optimization
+React.memo
+Lazy loading
+Code splitting
+useMemo
+useCallback
+
+
+
+🎯3 MUST BUILD PROJECTS (Portfolio Level)
+
+1️⃣ E-commerce Mini App
+Product list
+Product detail
+Cart
+API fetch
+Filtering & sorting
+
+2️⃣ Dashboard App
+Charts (Recharts)
+API data
+Search & filter
+Pagination
+
+3️⃣ Authentication App
+Login
+Protected routes
+Token storage
+Logout
+

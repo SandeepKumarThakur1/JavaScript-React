@@ -1,0 +1,95 @@
+🚀 PART 1: JAVASCRIPT (Core to Advanced)
+
+✅ STEP 1: JavaScript Fundamentals (2–3 Days)
+🔹 Topics You Must Learn
+var, let, const
+Data types
+Type coercion
+
+== vs ===
+
+Functions (normal + arrow)
+Scope
+Hoisting
+Closures
+this keyword
+Template literals
+Destructuring
+Spread & Rest operator
+
+🔹 Practice Tasks
+Reverse a string
+Check palindrome
+Count frequency of characters
+Remove duplicates from array
+Find largest number in array
+Convert array to object
+
+
+✅ STEP 2: Arrays & Objects Mastery (1–2 Days)
+🔹 Important Methods
+map()
+filter()
+reduce()
+find()
+some()
+every()
+sort()
+forEach()
+
+🔹 Practical
+Build:
+Shopping cart logic
+Filter products by price
+Sort users by age
+Group data using reduce()
+
+
+✅ STEP 3: Async JavaScript (Very Important)
+🔹 Topics
+Callbacks
+Promises
+async/await
+Fetch API
+Error handling
+try/catch
+Promise.all()
+
+🔹 Practical Projects
+Fetch users from API and display
+Create loading spinner
+Handle API error properly
+Fetch multiple APIs together
+
+Use:
+https://jsonplaceholder.typicode.com
+
+
+✅ STEP 4: DOM & Browser Concepts
+DOM manipulation
+Event delegation
+Bubbling & Capturing
+Debouncing
+Throttling
+LocalStorage
+SessionStorage
+
+🔹 Practical
+Build:
+Todo App (Vanilla JS)
+Search filter with debounce
+Dark/light mode toggle
+Form validation
+
+✅ STEP 5: Advanced JS
+Closures deep understanding
+Prototypal inheritance
+Event loop
+Call, apply, bind
+Deep copy vs shallow copy
+Memoization
+
+🔹Practice:
+Write custom debounce function
+Write custom map function
+Flatten nested array
